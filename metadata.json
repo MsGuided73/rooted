@@ -1,0 +1,6 @@
+{
+  "name": "Rooted",
+  "description": "Generate age-appropriate Bible study guides and activities based on a topic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
